@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>حلقة | دونات طازجة كل صباح</title>
+<meta name="description" content="حلقة — متجر دونات طازجة تُخبز كل صباح. اطلب أونلاين ويصلك طلبك ساخنًا.">
+<meta name="theme-color" content="#ff5c8a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;800;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#top" class="logo" aria-label="حلقة">
+      <span class="logo__mark" id="logoMark"></span>
+      <span class="logo__text">حلقة<small>DONUTS</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#menu">القائمة</a>
+      <a href="#offer">العروض</a>
+      <a href="#about">قصتنا</a>
+      <a href="#reviews">آراء الزبائن</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+    <div class="header__actions">
+      <button class="cart-btn" id="openCart" aria-label="السلة">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 7z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></svg>
+        <span class="cart-btn__count" id="cartCount">0</span>
+      </button>
+      <button class="burger" id="burger" aria-label="القائمة"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="blob blob--1"></div>
+    <div class="blob blob--2"></div>
+    <div class="container hero__inner">
+      <div class="hero__text reveal">
+        <span class="pill">🔥 تُخبز طازجة كل صباح منذ 6:00</span>
+        <h1>دونات <span class="hl">طريّة</span><br>تذوب في فمك</h1>
+        <p>عجينة تتخمّر 18 ساعة، وتغطيات مصنوعة يدويًا من شوكولاتة بلجيكية وفواكه حقيقية. اطلب الآن ويصلك طلبك دافئًا خلال 30 دقيقة.</p>
+        <div class="hero__cta">
+          <a href="#menu" class="btn btn--primary">اطلب الآن</a>
+          <a href="#offer" class="btn btn--ghost">شاهد العروض</a>
+        </div>
+        <div class="stats">
+          <div><b>+24</b><span>نكهة مميزة</span></div>
+          <div><b>4.9★</b><span>تقييم الزبائن</span></div>
+          <div><b>30د</b><span>متوسط التوصيل</span></div>
+        </div>
+      </div>
+      <div class="hero__art reveal">
+        <div class="hero__ring"></div>
+        <div class="hero__donut" id="heroDonut"></div>
+        <div class="float float--a" id="floatA"></div>
+        <div class="float float--b" id="floatB"></div>
+        <div class="float float--c" id="floatC"></div>
+        <div class="tag tag--price">من <b>5₪</b> فقط</div>
+        <div class="tag tag--fresh">🌿 مكونات طبيعية 100%</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>🍩 طازجة يوميًا</span><span>✦ شوكولاتة بلجيكية</span><span>🍓 فواكه حقيقية</span><span>✦ توصيل سريع</span><span>🍩 بدون مواد حافظة</span><span>✦ صناديق للهدايا</span>
+      <span>🍩 طازجة يوميًا</span><span>✦ شوكولاتة بلجيكية</span><span>🍓 فواكه حقيقية</span><span>✦ توصيل سريع</span><span>🍩 بدون مواد حافظة</span><span>✦ صناديق للهدايا</span>
+    </div>
+  </div>
+
+  <section class="features container">
+    <div class="feature reveal"><div class="feature__icon">🥐</div><h3>عجينة مخمّرة ببطء</h3><p>نترك العجينة 18 ساعة لتصبح خفيفة وهشّة كالسحاب.</p></div>
+    <div class="feature reveal"><div class="feature__icon">🍫</div><h3>تغطيات يدوية</h3><p>كل حبة تُغطّى باليد بشوكولاتة وصلصات نحضّرها في مطبخنا.</p></div>
+    <div class="feature reveal"><div class="feature__icon">🛵</div><h3>توصيل خلال 30 دقيقة</h3><p>تغليف حراري يحافظ على الدونات دافئة حتى باب بيتك.</p></div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">قائمتنا</span>
+        <h2>اختر نكهتك المفضلة</h2>
+        <p>كل الدونات تُحضّر طازجة يوميًا، وتنفد الكمية عادةً قبل المساء.</p>
+      </div>
+      <div class="filters" id="filters">
+        <button class="chip active" data-cat="all">الكل</button>
+        <button class="chip" data-cat="classic">كلاسيك</button>
+        <button class="chip" data-cat="filled">محشوّة</button>
+        <button class="chip" data-cat="premium">فاخرة</button>
+        <button class="chip" data-cat="box">صناديق</button>
+      </div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="offer container" id="offer">
+    <div class="offer__card reveal">
+      <div class="offer__text">
+        <span class="eyebrow eyebrow--light">عرض نهاية الأسبوع</span>
+        <h2>صندوق الدزّينة<br>بـ 72₪ بدل 96₪</h2>
+        <p>12 حبة من اختيار الشيف، مثالية للعائلة والاجتماعات والاحتفالات. والتوصيل مجاني.</p>
+        <div class="countdown" id="countdown">
+          <div><b id="cdH">00</b><span>ساعة</span></div>
+          <div><b id="cdM">00</b><span>دقيقة</span></div>
+          <div><b id="cdS">00</b><span>ثانية</span></div>
+        </div>
+        <button class="btn btn--light" id="offerAdd">أضف الصندوق إلى السلة</button>
+      </div>
+      <div class="offer__art" id="offerArt"></div>
+    </div>
+  </section>
+
+  <section class="about container" id="about">
+    <div class="about__art reveal" id="aboutArt"></div>
+    <div class="about__text reveal">
+      <span class="eyebrow">قصتنا</span>
+      <h2>بدأنا بفرن صغير وحلم كبير</h2>
+      <p>«حلقة» فكرة بدأت في مطبخ بيت صغير، بوصفة جدّة ورغبة في صنع أطرى دونات ذاقها الناس. اليوم نخبز أكثر من 2000 حبة كل صباح، وما زلنا نغطي كل واحدة منها باليد.</p>
+      <ul class="checks">
+        <li>دقيق فاخر وزبدة طبيعية</li>
+        <li>بدون مواد حافظة أو ألوان صناعية</li>
+        <li>خيارات نباتية وخالية من المكسرات</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">آراء الزبائن</span>
+        <h2>ماذا يقول عشّاق حلقة؟</h2>
+      </div>
+      <div class="reviews__grid">
+        <figure class="review reveal"><div class="stars">★★★★★</div><blockquote>أطرى دونات جربتها في حياتي! دونات اللوتس صارت إدماني الأسبوعي.</blockquote><figcaption><span class="avatar" style="background:#ffd1dc">س</span>سارة م.</figcaption></figure>
+        <figure class="review reveal"><div class="stars">★★★★★</div><blockquote>طلبت صندوق الدزّينة لاجتماع العمل، وصل دافئًا وخلص في خمس دقائق 😄</blockquote><figcaption><span class="avatar" style="background:#d6ecff">أ</span>أحمد ك.</figcaption></figure>
+        <figure class="review reveal"><div class="stars">★★★★★</div><blockquote>التغليف أنيق جدًا ويصلح هدية. البستاشيو شيء خرافي!</blockquote><figcaption><span class="avatar" style="background:#e3f5d3">ل</span>ليلى ع.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact container" id="contact">
+    <div class="contact__card reveal">
+      <div>
+        <span class="eyebrow">زورونا</span>
+        <h2>نحن بانتظارك 🍩</h2>
+        <div class="info">
+          <p>📍 شارع الرشيد، بجانب الميناء</p>
+          <p>🕕 يوميًا من 6:00 صباحًا حتى 11:00 مساءً</p>
+          <p>📞 <span dir="ltr" class="phone">+970 59 000 0000</span></p>
+        </div>
+      </div>
+      <form class="newsletter" id="newsletter">
+        <h3>احصل على خصم 15% على طلبك الأول</h3>
+        <p>اشترك ليصلك كل جديد من النكهات والعروض.</p>
+        <div class="newsletter__row">
+          <input type="email" id="nlEmail" placeholder="بريدك الإلكتروني" required>
+          <button class="btn btn--primary" type="submit">اشترك</button>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="logo logo--footer"><span class="logo__mark" id="logoMark2"></span><span class="logo__text">حلقة<small>DONUTS</small></span></div>
+    <p>© <span id="year"></span> حلقة للدونات. صُنع بحب وسكّر.</p>
+  </div>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="سلة المشتريات">
+  <div class="drawer__head">
+    <h3>سلتك</h3>
+    <button class="icon-btn" id="closeCart" aria-label="إغلاق">✕</button>
+  </div>
+  <div class="drawer__body" id="cartItems"></div>
+  <div class="drawer__foot" id="cartFoot">
+    <div class="progress" id="freeShip"></div>
+    <div class="row"><span>المجموع الفرعي</span><b id="subtotal">0₪</b></div>
+    <div class="row"><span>التوصيل</span><b id="delivery">0₪</b></div>
+    <div class="row row--total"><span>الإجمالي</span><b id="total">0₪</b></div>
+    <button class="btn btn--primary btn--block" id="checkoutBtn">إتمام الطلب</button>
+  </div>
+</aside>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="modal__box">
+    <button class="icon-btn modal__close" id="closeModal" aria-label="إغلاق">✕</button>
+    <div id="checkoutView">
+      <h3>بيانات التوصيل</h3>
+      <form id="checkoutForm" class="form">
+        <label>الاسم الكامل<input name="name" required placeholder="مثال: محمد أحمد"></label>
+        <label>رقم الجوال<input name="phone" required type="tel" pattern="[0-9+ ]{8,15}" placeholder="059xxxxxxx" dir="ltr"></label>
+        <label>العنوان<textarea name="address" required rows="2" placeholder="الحي، الشارع، رقم البناية"></textarea></label>
+        <div class="seg">
+          <span>طريقة الدفع</span>
+          <label class="seg__opt"><input type="radio" name="pay" value="الدفع عند الاستلام" checked><span>💵 عند الاستلام</span></label>
+          <label class="seg__opt"><input type="radio" name="pay" value="بطاقة"><span>💳 بطاقة</span></label>
+        </div>
+        <label>ملاحظات (اختياري)<input name="notes" placeholder="مثال: بدون رشّات"></label>
+        <div class="row row--total"><span>الإجمالي</span><b id="modalTotal">0₪</b></div>
+        <button class="btn btn--primary btn--block" type="submit">تأكيد الطلب</button>
+      </form>
+    </div>
+    <div id="successView" class="success" hidden>
+      <div class="success__icon">🎉</div>
+      <h3>تم استلام طلبك!</h3>
+      <p>رقم الطلب: <b id="orderNo"></b></p>
+      <p class="muted">سنتصل بك خلال دقائق لتأكيد الطلب، والتوصيل المتوقع خلال 30 دقيقة.</p>
+      <button class="btn btn--primary btn--block" id="doneBtn">رائع، شكرًا!</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
